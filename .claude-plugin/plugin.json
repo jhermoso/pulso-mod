@@ -1,0 +1,27 @@
+{
+  "name": "pulso",
+  "version": "0.3.0",
+  "description": "Panel de coordinación de varios proyectos: el pulso versionado de cada uno, sesiones, pendientes, calidad, costes y recursos, medidos por un harness local de sólo lectura",
+  "license": "GPL-2.0-or-later",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "carpetaDatos": {
+      "type": "string",
+      "title": "Carpeta de datos",
+      "description": "Carpeta con config.json y coordinacion.json; ahí escribe el harness. Vacía: variable PULSO_DATOS o la carpeta de datos del plugin.",
+      "default": ""
+    },
+    "intervaloSegundos": {
+      "type": "number",
+      "title": "Intervalo de refresco (segundos)",
+      "description": "Cada cuánto mide el harness en las sesiones orquestadoras. 0 desactiva el temporizador.",
+      "default": 300
+    },
+    "python": {
+      "type": "string",
+      "title": "Intérprete de Python",
+      "description": "Orden que ejecuta Python 3.9 o posterior (python, python3 o una ruta).",
+      "default": "python"
+    }
+  }
+}

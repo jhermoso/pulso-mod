@@ -1,0 +1,5 @@
+{
+  "name": "pulso-mod",
+  "owner": { "name": "jhermoso" },
+  "plugins": [{ "name": "pulso", "source": "./" }]
+}
